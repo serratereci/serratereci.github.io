@@ -169,6 +169,7 @@
         justify-content: center;
         position: relative;
         cursor: pointer;
+        margin-left: auto;
     }
 
     .navbar .navbar-header .navbar-togglebutton i {
