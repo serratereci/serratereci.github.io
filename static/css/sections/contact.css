@@ -49,7 +49,7 @@
 }
 
 .content .sub-content .sub-content-contact .contact-form-content .form-part .input-field:focus {
-    border-color: #0af;
+    border-color: var(--text-accent);
 }
 
 .content .sub-content .sub-content-contact .contact-form-content .form-part .input-label {

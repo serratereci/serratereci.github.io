@@ -18,6 +18,8 @@
     --border-secondary: #b7c9dc;
 
     --hover-primary: #dbe8f5;
+
+    --placeholder-color: #888;
 }
 
 :root[data-theme="dark"] {
@@ -40,4 +42,6 @@
     --border-secondary: #7b98b2;
 
     --hover-primary: #4c667c;
+
+    --placeholder-color: #666;
 }

@@ -1,5 +1,5 @@
 .placeholder {
-    color: #888;
+    color: var(--placeholder-color);
     font-style: italic;
 }
 
