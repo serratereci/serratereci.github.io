@@ -35,26 +35,8 @@
 .navbar .navbar-header .navbar-photo img {
     height: 250px;
     width: 250px;
-}
-
-.navbar .navbar-header .navbar-fullname {
-    color: var(--text-primary);
-    width: 100%;
-    margin-left: 10px;
-    font-size: 20px;
-    font-family: 'Playfair Display', serif;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin: auto;
-    position: absolute;
-    bottom: 0;
-    background-color: transparent;
-    text-align: center;
-}
-
-.navbar .navbar-header .navbar-fullname h4 {
-    margin: 0;
+    border-radius: 50%;
+    padding: 10px;
 }
 
 .navbar .navbar-header .navbar-togglebutton {

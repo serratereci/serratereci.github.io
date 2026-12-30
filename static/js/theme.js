@@ -14,12 +14,12 @@ export function applyTheme() {
 
     if (currentTheme === "light") {
         root.setAttribute("data-theme", "light");
-        icon.classList.replace("lnr-moon", "lnr-sun");
+        icon.classList.replace("lnr-sun", "lnr-moon");
     } else {
         root.setAttribute("data-theme", "dark");
-        icon.classList.replace("lnr-sun", "lnr-moon");
+        icon.classList.replace("lnr-moon", "lnr-sun");
     }
-}
+}   
 
 export function getCurrentTheme() {
     return currentTheme;

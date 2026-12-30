@@ -1,50 +1,50 @@
 
 :root {
     /* Backgrounds */
-    --background-primary: #25342D;
-    --background-secondary: #304239;
-    --background-tertiary: #1C2922;
-    --background-overlay: #1C2922CC;
-    --background-gradient: #00000066;
+    --background-primary: #FAF7F2;
+    --background-secondary: #E8EFE5;
+    --background-tertiary: #F5E6E3;
+    --background-gradient: linear-gradient(
+        135deg,
+        #E8EFE5 0%,
+        #FAF7F2 50%,
+        #F5E6E3 100%
+    );
 
     /* Text */
-    --text-primary: #F8F6F0;
-    --text-secondary: #B8C5BB;
-    --text-accent: #A5D3BC;
+    --text-primary: #35483A;
+    --text-secondary: #77736F;
+    --text-accent: #B98283;
 
     /* Borders */
-    --border-primary: #405348;
-    --border-secondary: #718579;
+    --border-primary: #E8E1D9;
+    --border-secondary: #D9E2D5;
 
-    /* Interactive */
-    --hover-primary: #416B58;
-
-    /* Additional accents */
-    --accent-coral: #E99A83;
-    --accent-yellow: #F3D58A;
+    /* Hover */
+    --hover-primary: #D9E5D6;
 }
 
-:root[data-theme="light"] {
+:root[data-theme="dark"] {
     /* Backgrounds */
-    --background-primary: #FFF9F2;
-    --background-secondary: #F0F4EE;
-    --background-tertiary: #E5EEE6;
-    --background-overlay: #FFF9F2CC;
-    --background-gradient: #FFFFFF33;
+    --background-primary: #222B25;
+    --background-secondary: #2D3930;
+    --background-tertiary: #3A3032;
+    --background-gradient: linear-gradient(
+        135deg,
+        #2D3930 0%,
+        #222B25 50%,
+        #3A3032 100%
+    );
 
     /* Text */
-    --text-primary: #283830;
-    --text-secondary: #5D6C62;
-    --text-accent: #397B70;
+    --text-primary: #F3F0E9;
+    --text-secondary: #B9B8AF;
+    --text-accent: #D9A5A2;
 
     /* Borders */
-    --border-primary: #DCE5DB;
-    --border-secondary: #A9B8AA;
+    --border-primary: #414B43;
+    --border-secondary: #4D5A4F;
 
-    /* Interactive */
-    --hover-primary: #D8E9DC;
-
-    /* Additional accents */
-    --accent-coral: #E99A83;
-    --accent-yellow: #F3D58A;
+    /* Hover */
+    --hover-primary: #3B4B3E;
 }
