@@ -1,1 +1,1 @@
-# _Serra Tereci Portfolio Website_
+# _Serra Tereci Personal Website_

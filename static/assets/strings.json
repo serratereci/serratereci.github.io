@@ -1,0 +1,329 @@
+{
+    "en": {
+        "head": {
+            "title": "Serra Tereci | Personal Website"
+        },
+        "navbar": {
+            "fullname": "Serra Tereci",
+            "home": "Home",
+            "aboutMe": "About Me",
+            "resume": "Resume",
+            "portfolio": "Portfolio",
+            "blog": "Blog",
+            "contact": "Contact",
+            "footer": {
+                "top": " © Serra Tereci",
+                "bottom": "All Right Reserved."
+            }
+        },
+        "settings": {
+            "otherLang": "TR"
+        },
+        "home": {
+            "header": "Home",
+            "name": "Serra",
+            "surname": "Tereci",
+            "jobIntro": "I am a",
+            "jobName": "Occupational Therapist",
+            "websiteInfo": "About This Website"
+        },
+        "about": {
+            "header": "About Me",
+            "summaryParts": [
+                "I am an occupational therapist specializing in providing therapeutic interventions to individuals with various physical, cognitive, or emotional challenges. I focus on helping clients improve their daily living skills and overall quality of life through personalized treatment plans."            ],
+            "table": {
+                "label": {
+                    "name": "Name:",
+                    "age": "Age:",
+                    "address": "Address:",
+                    "email": "E-mail:",
+                    "freelance": "Freelance:",
+                    "resume": "Resume:"
+                },
+                "value": {
+                    "name": "Serra Tereci",
+                    "address": "Samsun, Turkey",
+                    "freelance": "Available",
+                    "resume": "Download"
+                }
+            }
+        },
+        "resume": {
+            "header": "Resume",
+            "experienceHeader": "Experience",
+            "educationHeader": "Education",
+            "experiences": [
+                {
+                    "startYear": "-/-",
+                    "endYear": "-/-",
+                    "title": "Occupational Therapist",
+                    "company": "Amasya Sabuncuoglu Serefeddin Training and Research Hospital",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "-/-",
+                    "endYear": "-/-",
+                    "title": "Occupational Therapist",
+                    "company": "Ankara Asik Veysel Barrier-Free Living Center",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "-/-",
+                    "endYear": "-/-",
+                    "title": "Occupational Therapist",
+                    "company": "Aktivitoo Occupational Therapy and Development Center",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "-/-",
+                    "endYear": "-/-",
+                    "title": "Occupational Therapist",
+                    "company": "Ankara Speech and Language Development Center",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "-/-",
+                    "endYear": "-/-",
+                    "title": "Occupational Therapist",
+                    "company": "Ankara Gaziler Physical Therapy and Rehabilitation Training and Research Hospital",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "-/-",
+                    "endYear": "-/-",
+                    "title": "Occupational Therapist",
+                    "company": "SERCEV Barrier-Free Vocational and Technical Anatolian High School",
+                    "summaryParts": [
+                        "---"
+                    ]
+                }
+            ],
+            "educations": [
+                {
+                    "startYear": "09/2021",
+                    "endYear": "06/2025",
+                    "title": "Occupational Therapist - Bachelor's Degree",
+                    "company": "University of Health Sciences, Ankara, Turkey",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "09/2022",
+                    "endYear": "06/2024",
+                    "title": "Department of Child Development - Associate's Degree",
+                    "company": "Ataturk University, Erzurum, Turkey",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "09/2025",
+                    "endYear": "Present",
+                    "title": "Occupational Therapist - Master's Degree",
+                    "company": "Uskudar University, Istanbul, Turkey",
+                    "summaryParts": [
+                        "---"
+                    ]
+                }
+            ]
+        },
+        "portfolio": {
+            "header": "Portfolio",
+            "placeholder": "Loading..."
+        },
+        "blog": {
+            "header": "Blog",
+            "placeholder": "Loading..."
+        },
+        "contact": {
+            "header": "Contact",
+            "form": {
+                "title": "Let's Talk",
+                "name": "Name",
+                "email": "E-mail",
+                "message": "How can I help you?",
+                "submit": "Send"
+            },
+            "info": {
+                "email": "E-mail",
+                "location": "Samsun, Turkey",
+                "phone": "Not available"
+            }
+        }
+    },
+    "tr": {
+        "head": {
+            "title": "Serra Tereci | Kişisel Web Sitesi"
+        },
+        "navbar": {
+            "fullname": "Serra Tereci",
+            "home": "Ana Sayfa",
+            "aboutMe": "Hakkımda",
+            "resume": "Özgeçmiş",
+            "portfolio": "Portfolyo",
+            "blog": "Blog",
+            "contact": "İletişim",
+            "footer": {
+                "top": " © Serra Tereci",
+                "bottom": "Tüm Hakları Saklıdır."
+            }
+        },
+        "settings": {
+            "otherLang": "EN"
+        },
+        "home": {
+            "header": "Ana Sayfa",
+            "name": "Serra",
+            "surname": "Tereci",
+            "jobIntro": "Ben bir",
+            "jobName": "Ergoterapistim",
+            "websiteInfo": "Bu Web Sitesi Hakkında"
+        },
+        "about": {
+            "header": "Hakkımda",
+            "summaryParts": [
+                "Çeşitli fiziksel, bilişsel veya duygusal zorluklar yaşayan bireylere yönelik terapötik müdahaleler konusunda uzmanlaşmış bir ergoterapistim. Kişiye özel tedavi planları aracılığıyla danışanlarımın günlük yaşam becerilerini geliştirmelerine ve genel yaşam kalitelerini artırmalarına yardımcı olmaya odaklanıyorum."
+            ],
+            "table": {
+                "label": {
+                    "name": "İsim:",
+                    "age": "Yaş:",
+                    "address": "Adres:",
+                    "email": "E-posta:",
+                    "freelance": "Freelance:",
+                    "resume": "Özgeçmiş:"
+                },
+                "value": {
+                    "name": "Serra Tereci",
+                    "address": "Samsun, Türkiye",
+                    "freelance": "Uygun",
+                    "resume": "İndir"
+                }
+            }
+        },
+        "resume": {
+            "header": "Özgeçmiş",
+            "experienceHeader": "Deneyim",
+            "educationHeader": "Eğitim",
+            "experiences": [
+                {
+                    "startYear": "-/-",
+                    "endYear": "-/-",
+                    "title": "Ergoterapist",
+                    "company": "Amasya Sabuncuoğlu Şerefeddin Eğitim ve Araştırma Hastanesi",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "-/-",
+                    "endYear": "-/-",
+                    "title": "Ergoterapist",
+                    "company": "Ankara Aşık Veysel Engelsiz Yaşam Merkezi",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "-/-",
+                    "endYear": "-/-",
+                    "title": "Ergoterapist",
+                    "company": "Aktivitoo Ergoterapi ve Gelişim Merkezi",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "-/-",
+                    "endYear": "-/-",
+                    "title": "Ergoterapist",
+                    "company": "Ankara Dil Konuşma Gelişim Merkezi",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "-/-",
+                    "endYear": "-/-",
+                    "title": "Ergoterapist",
+                    "company": "Ankara Gaziler Fizik Tedavi ve Rehabilitasyon Eğitim ve Araştırma Hastanesi",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "-/-",
+                    "endYear": "-/-",
+                    "title": "Ergoterapist",
+                    "company": "SERÇEV Engelsiz Mesleki ve Teknik Anadolu Lisesi",
+                    "summaryParts": [
+                        "---"
+                    ]
+                }
+            ],
+            "educations": [
+                {
+                    "startYear": "09/2021",
+                    "endYear": "06/2025",
+                    "title": "Ergoterapist - Lisans",
+                    "company": "Sağlık Bilimleri Üniversitesi, Ankara, Türkiye",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "09/2022",
+                    "endYear": "06/2024",
+                    "title": "Çocuk Gelişimi Bölümü - Önlisans",
+                    "company": "Ataturk University, Erzurum, Turkey",
+                    "summaryParts": [
+                        "---"
+                    ]
+                },
+                {
+                    "startYear": "09/2025",
+                    "endYear": "Present",
+                    "title": "Ergoterapist - Yüksek Lisans",
+                    "company": "Uskudar University, Istanbul, Turkey",
+                    "summaryParts": [
+                        "---"
+                    ]
+                }
+            ]
+        },
+        "portfolio": {
+            "header": "Portfolyo",
+            "placeholder": "Yükleniyor..."
+        },
+        "blog": {
+            "header": "Blog",
+            "placeholder": "Yükleniyor..."
+        },
+        "contact": {
+            "header": "İletişim",
+            "form": {
+                "title": "Konuşalım",
+                "name": "İsim",
+                "email": "E-posta",
+                "message": "Size nasıl yardımcı olabilirim?",
+                "submit": "Gönder"
+            },
+            "info": {
+                "email": "E-posta",
+                "location": "Samsun, Türkiye",
+                "phone": "Kullanılamıyor"
+            }
+        }
+    }
+}
