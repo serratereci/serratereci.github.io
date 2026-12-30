@@ -12,7 +12,6 @@ export async function initUI() {
     setActiveMenuLink();
     setNavbarToggleButtonAction_mobile();
     setTurnOffNavbarOnPartClick_mobile();
-    setYearRelationalElements();
     populateEmailLinks();
     initContactForm();
     await showGithubRepos();
@@ -64,14 +63,6 @@ function setTurnOffNavbarOnPartClick_mobile() {
             icon.className = "lnr lnr-menu icon-menu";
         });
     });
-}
-
-function setYearRelationalElements() {
-    const currentYear = new Date().getFullYear();
-    document.getElementById("year").textContent = currentYear;
-
-    const birthYear = 2002;
-    document.getElementById("ageValue").textContent = currentYear - birthYear;
 }
 
 async function showGithubRepos() {
@@ -164,4 +155,3 @@ function setOnClickFunctions() {
 function toggleSettingsTab() {
     document.querySelector('.settings')?.classList.toggle("open");
 }
-
