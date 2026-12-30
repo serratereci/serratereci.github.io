@@ -1,6 +1,4 @@
-
 :root {
-    /* Backgrounds */
     --background-primary: #f8fafc;
     --background-secondary: #edf3fa;
     --background-tertiary: #e5edf7;
@@ -12,21 +10,17 @@
         #dedaf0 100%
     );
 
-    /* Text */
     --text-primary: #40546a;
     --text-secondary: #66788c;
     --text-accent: #a85d72;
 
-    /* Borders */
     --border-primary: #d4dde8;
     --border-secondary: #b7c9dc;
 
-    /* Hover */
     --hover-primary: #dbe8f5;
 }
 
 :root[data-theme="dark"] {
-    /* Backgrounds */
     --background-primary: #263442;
     --background-secondary: #304658;
     --background-tertiary: #405b73;
@@ -38,15 +32,12 @@
         #4d4f69 100%
     );
 
-    /* Text */
     --text-primary: #f5f7fa;
     --text-secondary: #d1dde8;
     --text-accent: #f2b7c5;
 
-    /* Borders */
     --border-primary: #607891;
     --border-secondary: #7b98b2;
 
-    /* Hover */
     --hover-primary: #4c667c;
 }
