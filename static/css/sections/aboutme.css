@@ -110,8 +110,8 @@
         flex-direction: column;
     }
 
-    .content .sub-content .sub-content-aboutme .info-summary,
-    .content .sub-content .sub-content-aboutme .resume-summary {
+    .content .sub-content .sub-content-aboutme .aboutme-info,
+    .content .sub-content .sub-content-aboutme .aboutme-education {
         width: 100%;
     }
 }
