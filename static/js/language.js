@@ -5,6 +5,9 @@ const cacheKey_currentLang = "current_lang";
 const cacheKey_langStrings = "lang_strings";
 const defaultLang = "tr";
 
+const aboutKnowmeInfosKey = "about.knowme.infos";
+const aboutResumeEducationsKey = "about.resume.educations";
+
 let currentLang = getCachedData(cacheKey_currentLang) || defaultLang;
 if (!getCachedData(cacheKey_currentLang)) {
     setCachedData(cacheKey_currentLang, currentLang);
@@ -36,11 +39,11 @@ function resolveValue(obj, path) {
     return acc;
 }
 
-function renderSummaryParts(el, summaryParts) {
+function renderAboutKnowmeInfos(el, summaryParts) {
     el.innerHTML = summaryParts.map(p => `<p>${p}</p>`).join('<br>');
 }
 
-function renderTimeline(el, items, type) {
+function renderAboutResumeEducations(el, items, type) {
     el.innerHTML = items.map(item => `
         <li class="${type}" data-type="${type}">
             <div class="${type}-years">
@@ -82,18 +85,13 @@ export async function applyStrings() {
             return;
         }
 
-        if (key === "about.summaryParts" && Array.isArray(value)) {
-            renderSummaryParts(el, value);
+        if (key === aboutKnowmeInfosKey && Array.isArray(value)) {
+            renderAboutKnowmeInfos(el, value);
             return;
         }
 
-        if (key === "resume.experiences" && Array.isArray(value)) {
-            renderTimeline(el, value, "experience");
-            return;
-        }
-
-        if (key === "resume.educations" && Array.isArray(value)) {
-            renderTimeline(el, value, "education");
+        if (key === aboutResumeEducationsKey && Array.isArray(value)) {
+            renderAboutResumeEducations(el, value, "education");
             return;
         }
 

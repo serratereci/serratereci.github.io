@@ -5,8 +5,25 @@
     height: 100%;
 }
 
-.content .sub-content .sub-content-aboutme .info-summary {
+.content .sub-content .sub-content-aboutme .info-summary,
+.content .sub-content .sub-content-aboutme .resume-summary {
     width: 50%;
+}
+
+.content .sub-content .sub-content-aboutme .info-summary .knowme-header,
+.content .sub-content .sub-content-aboutme .resume-summary .educations-header {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 16px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.knowme-header span, .educations span {
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--text-accent);
 }
 
 @media screen and (max-width: 992px) {
@@ -14,7 +31,89 @@
         flex-direction: column;
     }
 
-    .content .sub-content .sub-content-aboutme .info-summary {
+    .content .sub-content .sub-content-aboutme .info-summary,
+    .content .sub-content .sub-content-aboutme .resume-summary {
         width: 100%;
     }
+}
+
+
+
+
+.education {
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: row;
+}
+
+.education-list>.education:last-child {
+    margin-bottom: 0px;
+}
+
+.education-years {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 70px;
+}
+
+ .end-year {
+    font-weight: bold;
+}
+
+ .start-year {
+    font-weight: bold;
+    margin-top: auto;
+}
+
+ .education-line {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0px 20px 0px 10px;
+    color: var(--text-accent);
+}
+
+ .line-circle {
+    width: 14px;
+    height: 14px;
+    border: 2px solid var(--text-primary);
+    border-radius: 50%;
+    background-color: transparent;
+    padding: 0;
+    margin: 0;
+    border-color: var(--text-accent);
+}
+
+ .line-bar {
+    width: 2px;
+    background-color: var(--text-primary);
+    height: calc(100% - 28px);
+    margin: 0;
+    padding: 0;
+    background: var(--text-accent);
+}
+
+ .education-explanation {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.explanation-title {
+    font-weight: bold;
+    font-size: 18px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+ .explanation-company {
+    font-weight: bold;
+    font-size: 12px;
+    color: var(--text-accent);
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+ .explanation-summary {
+    font-size: 16px;
 }

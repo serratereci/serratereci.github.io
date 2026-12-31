@@ -1,6 +1,4 @@
 import { populateEmailLinks, initContactForm } from './services/mailService.js';
-import { getGithubRepos } from './services/githubService.js';
-import { getMediumBlogs } from './services/mediumService.js';
 import { toggleLanguage } from './language.js';
 import { toggleTheme } from './theme.js';
 
@@ -14,8 +12,6 @@ export async function initUI() {
     setTurnOffNavbarOnPartClick_mobile();
     populateEmailLinks();
     initContactForm();
-    await showGithubRepos();
-    await showMediumBlogs();
     checkInputFields();
     setOnClickFunctions();
 }
@@ -63,74 +59,6 @@ function setTurnOffNavbarOnPartClick_mobile() {
             icon.className = "lnr lnr-menu icon-menu";
         });
     });
-}
-
-async function showGithubRepos() {
-    const list = document.getElementById("githubRepoList");
-    const repos = await getGithubRepos();
-    list.innerHTML = "";
-
-    const filtered = repos.filter(r => !r.name.toLowerCase().includes("serratereci"));
-
-    filtered.forEach(repo => {
-        const li = document.createElement("li");
-        li.className = "portfolio";
-
-        li.innerHTML = `
-            <div class="portfolio-content">
-                <h3 class="portfolio-name">${formatRepoName(repo.name)}</h3>
-                <p class="portfolio-info">${formatRepoDescription(repo.description)}</p>
-                ${repo.has_pages ? `
-                    <div class="portfolio-links">
-                        <a class="portfolio-link" href="https://serratereci.github.io/${repo.name}" target="_blank" aria-label="Live demo of ${formatRepoName(repo.name)}">
-                            <i class="fa-solid fa-globe"></i>
-                        </a>
-                    </div>` : ""}
-            </div>
-        `;
-
-        li.addEventListener("click", (e) => {
-            if (!e.target.closest("a")) window.open(repo.html_url, "_blank");
-        });
-
-        list.appendChild(li);
-    });
-
-    function formatRepoName(name) {
-        if (!name) return "No information available.";
-        return name.split("-").map(w => w[0].toUpperCase() + w.slice(1)).join(" ");
-    }
-
-    function formatRepoDescription(desc) {
-        if (!desc) return "No information available.";
-        return desc.length > 100 ? desc.slice(0, 100) + " ..." : desc;
-    }
-}
-
-async function showMediumBlogs() {
-    const list = document.getElementById("mediumBlogList");
-    const blogs = await getMediumBlogs();
-    list.innerHTML = "";
-
-    blogs.forEach(blog => {
-        const li = document.createElement("li");
-        li.className = "blog";
-
-        li.innerHTML = `
-            <div class="blog-content">
-                <h3 class="blog-name">${blog.title}</h3>
-                <div class="blog-info">${formatBlogDescription(blog.description)}</div>
-            </div>
-        `;
-
-        li.addEventListener("click", () => window.open(blog.link, "_blank"));
-        list.appendChild(li);
-    });
-
-    function formatBlogDescription(desc) {
-        if (!desc) return "No information available.";
-        return desc.length > 100 ? desc.slice(0, 100) + " ..." : desc;
-    }
 }
 
 function checkInputFields() {

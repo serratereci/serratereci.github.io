@@ -28,41 +28,40 @@
         },
         "about": {
             "header": "About Me",
-            "summaryParts": [
-                "I am an occupational therapist specializing in providing therapeutic interventions to individuals with various physical, cognitive, or emotional challenges. I focus on helping clients improve their daily living skills and overall quality of life through personalized treatment plans."
-            ]
-        },
-        "resume": {
-            "header": "Resume",
-            "educationHeader": "Education",
-            "educations": [
-                {
-                    "startYear": "09/2025",
-                    "endYear": "Present",
-                    "title": "Occupational Therapist - Master's Degree",
-                    "company": "Uskudar University, Istanbul, Turkey",
-                    "summaryParts": [
-                        "---"
-                    ]
-                },
-                {
-                    "startYear": "09/2021",
-                    "endYear": "06/2025",
-                    "title": "Occupational Therapist - Bachelor's Degree",
-                    "company": "University of Health Sciences, Ankara, Turkey",
-                    "summaryParts": [
-                        "---"
-                    ]
-                }
-            ]
-        },
-        "portfolio": {
-            "header": "Portfolio",
-            "placeholder": "Loading..."
+            "knowme": {
+                "header": "Get To Know Me",
+                "infos": [
+                    "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
+                    "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
+                ]
+            },
+            "resume": {
+                "header": "Education",
+                "educations": [
+                    {
+                        "startYear": "09/2025",
+                        "endYear": "Present",
+                        "title": "Occupational Therapist - Master's Degree",
+                        "company": "Uskudar University, Istanbul, Turkey",
+                        "summaryParts": [
+                            "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
+                        ]
+                    },
+                    {
+                        "startYear": "09/2021",
+                        "endYear": "06/2025",
+                        "title": "Occupational Therapist - Bachelor's Degree",
+                        "company": "University of Health Sciences, Ankara, Turkey",
+                        "summaryParts": [
+                            "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
+                        ]
+                    }
+                ]
+            }
         },
         "blog": {
             "header": "Blog",
-            "placeholder": "Loading..."
+            "placeholder": "Soon..."
         },
         "contact": {
             "header": "Contact",
@@ -110,41 +109,40 @@
         },
         "about": {
             "header": "Hakkımda",
-            "summaryParts": [
-                "Çeşitli fiziksel, bilişsel veya duygusal zorluklar yaşayan bireylere yönelik terapötik müdahaleler konusunda uzmanlaşmış bir ergoterapistim. Kişiye özel tedavi planları aracılığıyla danışanlarımın günlük yaşam becerilerini geliştirmelerine ve genel yaşam kalitelerini artırmalarına yardımcı olmaya odaklanıyorum."
-            ]
-        },
-        "resume": {
-            "header": "Özgeçmiş",
-            "educationHeader": "Eğitim",
-            "educations": [
-                {
-                    "startYear": "09/2025",
-                    "endYear": "Present",
-                    "title": "Ergoterapist - Yüksek Lisans",
-                    "company": "Uskudar University, Istanbul, Turkey",
-                    "summaryParts": [
-                        "---"
-                    ]
-                },
-                {
-                    "startYear": "09/2021",
-                    "endYear": "06/2025",
-                    "title": "Ergoterapist - Lisans",
-                    "company": "Sağlık Bilimleri Üniversitesi, Ankara, Türkiye",
-                    "summaryParts": [
-                        "---"
-                    ]
-                }
-            ]
-        },
-        "portfolio": {
-            "header": "Portfolyo",
-            "placeholder": "Yükleniyor..."
+            "knowme": {
+                "header": "Beni Tanıyın",
+                "infos": [
+                    "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
+                    "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
+                ]
+            },
+            "resume": {
+                "header": "Eğitim",
+                "educations": [
+                    {
+                        "startYear": "09/2025",
+                        "endYear": "Günümüz",
+                        "title": "Ergoterapist - Yüksek Lisans",
+                        "company": "Üsküdar Üniversitesi, İstanbul, Türkiye",
+                        "summaryParts": [
+                            "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
+                        ]
+                    },
+                    {
+                        "startYear": "09/2021",
+                        "endYear": "06/2025",
+                        "title": "Ergoterapist - Lisans",
+                        "company": "Sağlık Bilimleri Üniversitesi, Ankara, Türkiye",
+                        "summaryParts": [
+                            "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
+                        ]
+                    }
+                ]
+            }
         },
         "blog": {
             "header": "Blog",
-            "placeholder": "Yükleniyor..."
+            "placeholder": "Yakında..."
         },
         "contact": {
             "header": "İletişim",
