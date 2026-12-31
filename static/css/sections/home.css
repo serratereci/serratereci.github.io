@@ -35,35 +35,23 @@
     text-align: center;
 }
 
-.content .sub-content .sub-content-home .home-personal-info .sub-content-home-name {
+.content .sub-content .sub-content-home .home-personal-info .sub-content-home-job {
     font-family: 'Playfair Display', serif;
     font-weight: bold;
     font-size: 48px;
     letter-spacing: 1px;
     margin-bottom: 20px;
+
+    /* 
+    background-color: var(--gradient-background);
+    opacity: 0.8;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); */
 }
 
-.content .sub-content .sub-content-home .home-personal-info .sub-content-home-name .surname {
+.content .sub-content .sub-content-home .home-personal-info .sub-content-home-job .title {
     color: var(--text-accent);
-}
-
-.content .sub-content .sub-content-home .home-personal-info .sub-content-home-job {
-    font-size: 24px;
-    letter-spacing: 1px;
-    margin-bottom: 20px;
-}
-
-.content .sub-content .sub-content-home .home-personal-info .sub-content-home-job .jobname {
-    position: relative;
-    border-bottom: 2px solid var(--text-accent);
-}
-
-.content .sub-content .sub-content-home .home-personal-info .sub-content-home-job .jobname::after {
-    position: absolute;
-    top: 0;
-    right: -6px;
-    content: '|';
-    animation: blink 0.7s steps(1) infinite;
 }
 
 .content .sub-content .sub-content-home .home-website-info {

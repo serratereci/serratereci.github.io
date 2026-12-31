@@ -5,8 +5,8 @@ const cacheKey_currentLang = "current_lang";
 const cacheKey_langStrings = "lang_strings";
 const defaultLang = "tr";
 
-const aboutKnowmeInfosKey = "about.knowme.infos";
-const aboutResumeEducationsKey = "about.resume.educations";
+const aboutInfoContentsKey = "about.info.contents";
+const aboutEducationContentsKey = "about.education.contents";
 
 let currentLang = getCachedData(cacheKey_currentLang) || defaultLang;
 if (!getCachedData(cacheKey_currentLang)) {
@@ -85,12 +85,12 @@ export async function applyStrings() {
             return;
         }
 
-        if (key === aboutKnowmeInfosKey && Array.isArray(value)) {
+        if (key === aboutInfoContentsKey && Array.isArray(value)) {
             renderAboutKnowmeInfos(el, value);
             return;
         }
 
-        if (key === aboutResumeEducationsKey && Array.isArray(value)) {
+        if (key === aboutEducationContentsKey && Array.isArray(value)) {
             renderAboutResumeEducations(el, value, "education");
             return;
         }

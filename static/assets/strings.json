@@ -20,24 +20,22 @@
         },
         "home": {
             "header": "Home",
-            "name": "Serra",
-            "surname": "Tereci",
-            "jobIntro": "I am a",
-            "jobName": "Occupational Therapist",
+            "title": "Occupational Therapist",
+            "fullname": "Serra Tereci",
             "websiteInfo": "About This Website"
         },
         "about": {
             "header": "About Me",
-            "knowme": {
+            "info": {
                 "header": "Get To Know Me",
-                "infos": [
+                "contents": [
                     "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
                     "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
                 ]
             },
-            "resume": {
+            "education": {
                 "header": "Education",
-                "educations": [
+                "contents": [
                     {
                         "startYear": "09/2025",
                         "endYear": "Present",
@@ -101,24 +99,22 @@
         },
         "home": {
             "header": "Ana Sayfa",
-            "name": "Serra",
-            "surname": "Tereci",
-            "jobIntro": "Ben bir",
-            "jobName": "Ergoterapistim",
+            "title": "Ergoterapist",
+            "fullname": "Serra Tereci",
             "websiteInfo": "Bu Web Sitesi Hakkında"
         },
         "about": {
             "header": "Hakkımda",
-            "knowme": {
+            "info": {
                 "header": "Beni Tanıyın",
-                "infos": [
+                "contents": [
                     "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
                     "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
                 ]
             },
-            "resume": {
+            "education": {
                 "header": "Eğitim",
-                "educations": [
+                "contents": [
                     {
                         "startYear": "09/2025",
                         "endYear": "Günümüz",

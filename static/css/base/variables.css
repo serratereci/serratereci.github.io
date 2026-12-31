@@ -3,12 +3,7 @@
     --background-secondary: #edf3fa;
     --background-tertiary: #e5edf7;
 
-    --background-gradient: linear-gradient(
-        135deg,
-        #f1dfe7 0%,
-        #dcecf7 55%,
-        #dedaf0 100%
-    );
+    --background-gradient: #FFFFFF33;
 
     --text-primary: #40546a;
     --text-secondary: #66788c;
@@ -27,12 +22,7 @@
     --background-secondary: #304658;
     --background-tertiary: #405b73;
 
-    --background-gradient: linear-gradient(
-        135deg,
-        #5d4c58 0%,
-        #405a70 55%,
-        #4d4f69 100%
-    );
+    --background-gradient: #00000099;
 
     --text-primary: #f5f7fa;
     --text-secondary: #d1dde8;
